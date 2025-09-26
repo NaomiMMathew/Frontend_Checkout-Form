@@ -1,0 +1,146 @@
+/* ===== Global Styles ===== */
+body {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: linear-gradient(120deg, #e0f7fa 0%, #aa5db6 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #0c212f;
+  letter-spacing: 0.01em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===== Form Container ===== */
+form {
+  background-color:rgb(142, 143, 221);/* white card */
+  padding: 4rem;
+  border-radius: 3rem; /* rounded corners */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15); /* subtle shadow */
+  width: 100%;
+  max-width: 400px;
+  text-align: left;
+  transition: transform 0.2s;
+}
+
+form:hover {
+  transform: translateY(-2px); /* subtle lift on hover */
+}
+
+/* ===== Form Elements ===== */
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+input {
+  width: 100%;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.2s;
+  margin-bottom: 0.25rem;
+}
+
+input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+input::placeholder {
+  color: #9ca3af;
+}
+
+/* ===== Error Styling ===== */
+input.error {
+  border-color: #ef4444;
+}
+
+.error-message {
+  color: #ef4444;
+  font-size: 0.8rem;
+  margin-bottom: 0.5rem;
+}
+
+/* ===== Button Styles ===== */
+button {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: none;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+button.primary {
+  background-color: #10b981; /* green */
+  color: #ffffff;
+}
+
+button.primary:hover:not(:disabled) {
+  background-color: #059669; /* darker green on hover */
+}
+
+/* ===== Modal Styles ===== */
+.modal-overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-container {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px;
+  text-align: left;
+}
+
+.modal-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #111827;
+  text-align: center;
+}
+
+.modal-content p {
+  margin-bottom: 0.5rem;
+}
+
+.modal-button {
+  margin-top: 1.5rem;
+  width: 100%;
+  background-color: #3b82f6;
+  color: white;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.modal-button:hover {
+  background-color: #2563eb;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  form, .modal-container {
+    padding: 1.5rem;
+  }
+}
